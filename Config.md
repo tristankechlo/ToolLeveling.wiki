@@ -11,7 +11,7 @@
 | `itemValues` | object | see below | description |
 
 ## Default Config
-```
+```jsoniq
 {
 	"upgradeCostMultiplier" : 1.0,
 	"minUpgradeCost" : 10,
