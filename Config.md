@@ -1,14 +1,14 @@
 ## Config options explained
 
-| Option| Description | Datatype | Default |
+| Option| Datatype | Default | Description |
 | --- | --- | --- | --- |
-| `upgradeCostMultiplier` | description | float | 1.0 |
-| `minUpgradeCost` | description | integer | 10 |
-| `allowIncompatibleEnchantments` | description | boolean | true |
-| `allowWrongEnchantments` | description | boolean | false |
-| `enchantmentBlacklist` | description | array | see below |
-| `enchantmentCaps` | description | object | see below |
-| `itemValues` | description | object | see below |
+| `upgradeCostMultiplier` | float | 1.0 | description |
+| `minUpgradeCost` | integer | 10 | description |
+| `allowIncompatibleEnchantments` | boolean | true | description |
+| `allowWrongEnchantments` | boolean | false | description |
+| `enchantmentBlacklist` | array | see below | description |
+| `enchantmentCaps` | object | see below | description |
+| `itemValues` | object | see below | description |
 
 ## Default Config
 ```
