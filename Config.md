@@ -3,20 +3,25 @@
 | Option| Datatype | Default | Description |
 | --- | --- | --- | --- |
 | `upgradeCostMultiplier` | float | 1.0 | description |
-| `minUpgradeCost` | integer | 10 | description |
+| `minUpgradeCost` | integer | 1000 | description |
 | `allowIncompatibleEnchantments` | boolean | true | description |
 | `allowWrongEnchantments` | boolean | false | description |
+| `defaultItemWorth` | integer | 10 | description |
+| `allowLevelingOfUselessEnchantments` | boolean | false | description |
+| `allowLevelingOfBreakingEnchanments` | boolean | false | description |
 | `enchantmentBlacklist` | array | see below | description |
 | `enchantmentCaps` | object | see below | description |
-| `itemValues` | object | see below | description |
 
 ## Default Config
 ```jsoniq
 {
 	"upgradeCostMultiplier" : 1.0,
-	"minUpgradeCost" : 10,
+	"minUpgradeCost" : 1000,
 	"allowIncompatibleEnchantments" : true,
 	"allowWrongEnchantments" : false,
+	"defaultItemWorth" : 10,
+	"allowLevelingOfUselessEnchantments" : false,
+	"allowLevelingOfBreakingEnchanments" : false,
 	"enchantmentBlacklist" : [
 		"minecraft:mending",
 		"minecraft:aqua_affinity",
@@ -29,11 +34,7 @@
 		"minecraft:silk_touch"
 	],
 	"enchantmentCaps" : {
-		"minecraft:fire_protection" : 1000
-	},
-	"itemValues" : {
-		"minecraft:nether_star" : 1000,
-		"minecraft:netherite_ingot" : 50
+		"minecraft:fire_protection" : 100
 	}
 }
 ```
