@@ -46,7 +46,9 @@
 ### allowIncompatibleEnchantments
 > wether or not it is allowed to combine enchantments which are usually not compatible
 ### allowWrongEnchantments
-> ...
+> wether or not it is allowed to put enchantments on tools which are normaly not compatible
+
+> for example sharpness on armor
 ### defaultItemWorth
 > the default item worth for all items which are not included in the *item_values.json*
 ### allowLevelingOfUselessEnchantments
