@@ -1,14 +1,13 @@
 ## Config options explained
-
 | Option| Datatype | Default | Description |
 | --- | --- | --- | --- |
 | `upgradeCostMultiplier` | float | 1.0 | description |
 | `minUpgradeCost` | integer | 1000 | description |
 | `allowIncompatibleEnchantments` | boolean | true | description |
-| `allowWrongEnchantments` | boolean | false | description |
+| `allowWrongEnchantments` | boolean | true | description |
 | `defaultItemWorth` | integer | 10 | description |
-| `allowLevelingOfUselessEnchantments` | boolean | false | description |
-| `allowLevelingOfBreakingEnchanments` | boolean | false | description |
+| `allowLevelingOfUselessEnchantments` | boolean | true | description |
+| `allowLevelingOfBreakingEnchanments` | boolean | true | description |
 | `enchantmentBlacklist` | array | see below | description |
 | `enchantmentCaps` | object | see below | description |
 
@@ -18,10 +17,10 @@
 	"upgradeCostMultiplier" : 1.0,
 	"minUpgradeCost" : 1000,
 	"allowIncompatibleEnchantments" : true,
-	"allowWrongEnchantments" : false,
+	"allowWrongEnchantments" : true,
 	"defaultItemWorth" : 10,
-	"allowLevelingOfUselessEnchantments" : false,
-	"allowLevelingOfBreakingEnchanments" : false,
+	"allowLevelingOfUselessEnchantments" : true,
+	"allowLevelingOfBreakingEnchanments" : true,
 	"enchantmentBlacklist" : [
 		"minecraft:mending",
 		"minecraft:aqua_affinity",
@@ -38,3 +37,27 @@
 	}
 }
 ```
+
+## Details
+### upgradeCostMultiplier
+> adjust the payment cost with this multiplier
+### minUpgradeCost
+> minimum payment cost for all enchantments
+### allowIncompatibleEnchantments
+> wether or not it is allowed to combine enchantments which are usually not compatible
+### allowWrongEnchantments
+> ...
+### defaultItemWorth
+> the default item worth for all items which are not included in the *item_values.json*
+### allowLevelingOfUselessEnchantments
+> wether or not it is allowed to level enchantments whose default maximum level is 1(for example _silk_touch_)
+
+> leveling those enchantments will normaly not have any effect
+### allowLevelingOfBreakingEnchanments
+> wether or not it is allowed to level enchantments below the point where the enchantment will be useless
+
+> for example _quick_charge_ will make the cross-bow unusable after level 5
+### enchantmentBlacklist
+> a list of enchantments which are not allowed to be leveled in the tool leveling table
+### enchantmentCaps
+> if you want for other enchantments to have a new maximum level, insert them in this list
