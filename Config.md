@@ -1,15 +1,17 @@
-## Config options explained
-| Option| Datatype | Default | Description |
+
+| Option| Datatype | Default | Detail|
 | --- | --- | --- | --- |
-| `upgradeCostMultiplier` | float | 1.0 | description |
-| `minUpgradeCost` | integer | 1000 | description |
-| `allowIncompatibleEnchantments` | boolean | true | description |
-| `allowWrongEnchantments` | boolean | true | description |
-| `defaultItemWorth` | integer | 10 | description |
-| `allowLevelingOfUselessEnchantments` | boolean | true | description |
-| `allowLevelingOfBreakingEnchanments` | boolean | true | description |
-| `enchantmentBlacklist` | array | see below | description |
-| `enchantmentCaps` | object | see below | description |
+| `upgradeCostMultiplier` | float | 1.0 | [click me](https://github.com/tristankechlo/Tool-Leveling/wiki/Config#upgradecostmultiplier) |
+| `minUpgradeCost` | integer | 1000 | [click me](https://github.com/tristankechlo/Tool-Leveling/wiki/Config#minUpgradeCost) |
+| `allowIncompatibleEnchantments` | boolean | true | [click me](https://github.com/tristankechlo/Tool-Leveling/wiki/Config#allowIncompatibleEnchantments) |
+| `allowWrongEnchantments` | boolean | true | [click me](https://github.com/tristankechlo/Tool-Leveling/wiki/Config#allowWrongEnchantments) |
+| `defaultItemWorth` | integer | 10 | [click me](https://github.com/tristankechlo/Tool-Leveling/wiki/Config#defaultItemWorth) |
+| `allowLevelingOfUselessEnchantments` | boolean | true | [click me](https://github.com/tristankechlo/Tool-Leveling/wiki/Config#allowLevelingOfUselessEnchantments) |
+| `allowLevelingOfBreakingEnchanments` | boolean | true | [click me](https://github.com/tristankechlo/Tool-Leveling/wiki/Config#allowLevelingOfBreakingEnchanments) |
+| `globalEnchantmentCap` | integer | 0 | [click me](https://github.com/tristankechlo/Tool-Leveling/wiki/Config#globalEnchantmentCap) |
+| `enchantmentWhitelist` | array | empty array | [click me](https://github.com/tristankechlo/Tool-Leveling/wiki/Config#enchantmentWhitelist) |
+| `enchantmentBlacklist` | array | see below | [click me](https://github.com/tristankechlo/Tool-Leveling/wiki/Config#enchantmentBlacklist) |
+| `enchantmentCaps` | object | see below | [click me](https://github.com/tristankechlo/Tool-Leveling/wiki/Config#enchantmentCaps) |
 
 ## Default Config
 ```jsoniq
@@ -17,10 +19,12 @@
 	"upgradeCostMultiplier" : 1.0,
 	"minUpgradeCost" : 1000,
 	"allowIncompatibleEnchantments" : true,
-	"allowWrongEnchantments" : true,
+	"allowWrongEnchantments" : false,
 	"defaultItemWorth" : 10,
-	"allowLevelingOfUselessEnchantments" : true,
-	"allowLevelingOfBreakingEnchanments" : true,
+	"allowLevelingOfUselessEnchantments" : false,
+	"allowLevelingOfBreakingEnchanments" : false,
+	"globalEnchantmentCap" : 0,
+	"enchantmentWhitelist" : [],
 	"enchantmentBlacklist" : [
 		"minecraft:mending",
 		"minecraft:aqua_affinity",
@@ -59,7 +63,18 @@
 > wether or not it is allowed to level enchantments below the point where the enchantment will be useless
 
 > for example _quick_charge_ will make the cross-bow unusable after level 5
+### globalEnchantmentCap
+> if you want all enchantments to have a new maximum level, set this option to a value higher than 0
+
+> this option if not active when it is set to 0
+### enchantmentWhitelist
+> if this list is not empty, every enchanment not listed in here, will be blacklisted
+
+> to deactivate the whitelist, leave it empty
 ### enchantmentBlacklist
 > a list of enchantments which are not allowed to be leveled in the tool leveling table
+
+> only effective when the *enchantmentWhitelist* is empty
 ### enchantmentCaps
-> if you want for other enchantments to have a new maximum level, insert them in this list
+> if you want specific enchantments to have a new maximum level, insert them in this list
+> only effective when *globalEnchantmentCap* is 0
