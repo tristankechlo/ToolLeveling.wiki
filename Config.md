@@ -14,6 +14,7 @@
 | `enchantmentCaps` | object | see below | [click me](https://github.com/tristankechlo/Tool-Leveling/wiki/Config#enchantmentCaps) |
 
 ## Default Config
+to check if your config-file has the correct syntax, test your configuration on this website: [https://jsonlint.com/](https://jsonlint.com/)
 ```jsoniq
 {
 	"upgradeCostMultiplier" : 1.0,
