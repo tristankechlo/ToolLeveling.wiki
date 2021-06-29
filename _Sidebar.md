@@ -1,7 +1,10 @@
 * [Home][home]
-* [Config][config]
+* [Configs][config]
+    * [General Config][config]
+    * [Item Values][config2]
 * [Commands][commands]
 
 [home]: https://github.com/tristankechlo/Tool-Leveling/wiki
 [config]: https://github.com/tristankechlo/Tool-Leveling/wiki/Config
 [commands]: https://github.com/tristankechlo/Tool-Leveling/wiki/Commands
+[config2]: https://github.com/tristankechlo/ToolLeveling/wiki/Default-Item-Values
