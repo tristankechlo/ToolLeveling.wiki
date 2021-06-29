@@ -5,10 +5,10 @@ all values can be changed in the file `../config/toolleveling/toolleveling.json`
 ### Ores
 |   | Item Name | Value |
 | :-: | :-: | :-: |
-| | COAL | 8|
-| | COAL_ORE | 30 |
-| | COAL_BLOCK | 73 |
-| | IRON_INGOT | 15 |
+| ![coal](https://static.wikia.nocookie.net/minecraft_gamepedia/images/5/58/Coal_JE4_BE3.png/revision/latest/scale-to-width-down/25?cb=20190430040242) | COAL | 8|
+| ![coal ore](https://static.wikia.nocookie.net/minecraft_gamepedia/images/4/48/Coal_Ore_JE5_BE4.png/revision/latest/scale-to-width-down/25?cb=20210325235945) | COAL_ORE | 30 |
+| ![coal block](https://static.wikia.nocookie.net/minecraft_gamepedia/images/c/cc/Block_of_Coal_JE3_BE2.png/revision/latest/scale-to-width-down/25?cb=20200224223204) | COAL_BLOCK | 73 |
+| ![iron ingot](https://static.wikia.nocookie.net/minecraft_gamepedia/images/f/fc/Iron_Ingot_JE3_BE2.png/revision/latest/scale-to-width-down/25?cb=20200523233216) | IRON_INGOT | 15 |
 | | IRON_ORE | 12 |
 | | IRON_BLOCK | 135 |
 | | GOLD_INGOT | 40 |
