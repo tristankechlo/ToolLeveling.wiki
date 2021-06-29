@@ -1,14 +1,14 @@
 
 | Option| Datatype | Default | Detail|
 | --- | --- | --- | --- |
-| `upgradeCostMultiplier` | float | 1.0 | [click me](https://github.com/tristankechlo/Tool-Leveling/wiki/Config#upgradecostmultiplier) |
-| `minUpgradeCost` | integer | 1000 | [click me](https://github.com/tristankechlo/Tool-Leveling/wiki/Config#minUpgradeCost) |
+| `upgradeCostMultiplier` | double | 1.0 | [click me](https://github.com/tristankechlo/Tool-Leveling/wiki/Config#upgradecostmultiplier) |
+| `minUpgradeCost` | long | 1000 | [click me](https://github.com/tristankechlo/Tool-Leveling/wiki/Config#minUpgradeCost) |
 | `allowIncompatibleEnchantments` | boolean | true | [click me](https://github.com/tristankechlo/Tool-Leveling/wiki/Config#allowIncompatibleEnchantments) |
 | `allowWrongEnchantments` | boolean | true | [click me](https://github.com/tristankechlo/Tool-Leveling/wiki/Config#allowWrongEnchantments) |
-| `defaultItemWorth` | integer | 10 | [click me](https://github.com/tristankechlo/Tool-Leveling/wiki/Config#defaultItemWorth) |
+| `defaultItemWorth` | long | 10 | [click me](https://github.com/tristankechlo/Tool-Leveling/wiki/Config#defaultItemWorth) |
 | `allowLevelingOfUselessEnchantments` | boolean | true | [click me](https://github.com/tristankechlo/Tool-Leveling/wiki/Config#allowLevelingOfUselessEnchantments) |
 | `allowLevelingOfBreakingEnchanments` | boolean | true | [click me](https://github.com/tristankechlo/Tool-Leveling/wiki/Config#allowLevelingOfBreakingEnchanments) |
-| `globalEnchantmentCap` | integer | 0 | [click me](https://github.com/tristankechlo/Tool-Leveling/wiki/Config#globalEnchantmentCap) |
+| `globalEnchantmentCap` | short | 0 | [click me](https://github.com/tristankechlo/Tool-Leveling/wiki/Config#globalEnchantmentCap) |
 | `enchantmentWhitelist` | array | empty array | [click me](https://github.com/tristankechlo/Tool-Leveling/wiki/Config#enchantmentWhitelist) |
 | `enchantmentBlacklist` | array | see below | [click me](https://github.com/tristankechlo/Tool-Leveling/wiki/Config#enchantmentBlacklist) |
 | `enchantmentCaps` | object | see below | [click me](https://github.com/tristankechlo/Tool-Leveling/wiki/Config#enchantmentCaps) |
