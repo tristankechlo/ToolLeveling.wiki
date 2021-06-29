@@ -45,37 +45,50 @@ to check if your config-file has the correct syntax, test your configuration on 
 
 ## Details
 ### upgradeCostMultiplier
-> adjust the payment cost with this multiplier
+ * adjust the payment cost with this multiplier
+
+
 ### minUpgradeCost
-> minimum payment cost for all enchantments
+ * minimum payment cost for all enchantments
+
+
 ### allowIncompatibleEnchantments
-> wether or not it is allowed to combine enchantments which are usually not compatible
+ * wether or not it is allowed to combine enchantments which are usually not compatible
+
+
 ### allowWrongEnchantments
-> wether or not it is allowed to put enchantments on tools which are normaly not compatible
+ * wether or not it is allowed to put enchantments on tools which are normaly not compatible
+ * (for example _sharpness_ on armor)
 
-> for example sharpness on armor
 ### defaultItemWorth
-> the default item worth for all items which are not included in the *item_values.json*
+ * the default item worth for all items which are not included in the *item_values.json*
+
+
 ### allowLevelingOfUselessEnchantments
-> wether or not it is allowed to level enchantments whose default maximum level is 1(for example _silk_touch_)
+ * wether or not it is allowed to level enchantments whose default maximum level is 1 (for example _silk_touch_)
+ * leveling those enchantments will normaly not have any effect
 
-> leveling those enchantments will normaly not have any effect
+
 ### allowLevelingOfBreakingEnchanments
-> wether or not it is allowed to level enchantments below the point where the enchantment will be useless
+ * wether or not it is allowed to level enchantments below the point where the enchantment will be useless
+ * for example _quick_charge_ will make the cross-bow unusable after level 5
 
-> for example _quick_charge_ will make the cross-bow unusable after level 5
+
 ### globalEnchantmentCap
-> if you want all enchantments to have a new maximum level, set this option to a value higher than 0
+ * if you want all enchantments to have a new maximum level, set this option to a value higher than 0
+ * this option if not active when it is set to 0
 
-> this option if not active when it is set to 0
+
 ### enchantmentWhitelist
-> if this list is not empty, every enchanment not listed in here, will be blacklisted
+ * if this list is not empty, every enchanment not listed in here, will be blacklisted
+ * to deactivate the whitelist, leave it empty
 
-> to deactivate the whitelist, leave it empty
+
 ### enchantmentBlacklist
-> a list of enchantments which are not allowed to be leveled in the tool leveling table
+ * a list of enchantments which are not allowed to be leveled in the tool leveling table
+ * only effective when the *enchantmentWhitelist* is empty
 
-> only effective when the *enchantmentWhitelist* is empty
+
 ### enchantmentCaps
-> if you want specific enchantments to have a new maximum level, insert them in this list
-> only effective when *globalEnchantmentCap* is 0
+ * if you want specific enchantments to have a new maximum level, insert them in this list
+ * only effective when *globalEnchantmentCap* is 0
