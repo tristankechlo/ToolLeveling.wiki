@@ -5,7 +5,7 @@ all values can be changed in the file `../config/toolleveling/toolleveling.json`
 ### Ores
 |   | Item Name | Value |
 | :-: | :-: | :-: |
-| | Coal | 8|
+| | COAL | 8|
 | | COAL_ORE | 30 |
 | | COAL_BLOCK | 73 |
 | | IRON_INGOT | 15 |
