@@ -1,5 +1,5 @@
 ## How to find the configs?
-since the `modversion 1.2.0` all configuration structure of Tool Leveling looks like this
+since the `modversion 1.2.0` the configuration structure of Tool Leveling looks like this
 ```
 .
 ├─ config
