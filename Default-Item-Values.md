@@ -1,4 +1,3 @@
-## Item Values
 these are the values of the items, when the config hasn't been altered  
 all items not listed in here have the [defaultItemWorth](https://github.com/tristankechlo/ToolLeveling/wiki/Config#defaultItemWorth)  
 all values can be changed in the file `../config/toolleveling/toolleveling.json`
