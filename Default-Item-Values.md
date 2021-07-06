@@ -1,6 +1,7 @@
-these are the values of the items, when the config hasn't been altered  
-all items not listed in here have the [defaultItemWorth](https://github.com/tristankechlo/ToolLeveling/wiki/Config#defaultItemWorth)  
-all values can be changed in the file `../config/toolleveling/toolleveling.json`
+ - these are the values of the items, when the config hasn't been altered
+ - all items not listed in here have the [defaultItemWorth](https://github.com/tristankechlo/ToolLeveling/wiki/Config#defaultItemWorth)
+ - all values can be changed in the file `../config/toolleveling/toolleveling.json`
+ - items can be added/removed from the config
 ### Ores
 |   | Item Name | Value | | | Item Name | Value | | | Item Name | Value |
 | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: |
