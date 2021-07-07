@@ -1,17 +1,17 @@
 
 | Option| Datatype | Default | Detail|
 | --- | --- | --- | --- |
-| `upgradeCostMultiplier` | double | 1.0 | [click me](https://github.com/tristankechlo/Tool-Leveling/wiki/Config#upgradecostmultiplier) |
-| `minUpgradeCost` | long | 1000 | [click me](https://github.com/tristankechlo/Tool-Leveling/wiki/Config#minUpgradeCost) |
-| `allowIncompatibleEnchantments` | boolean | true | [click me](https://github.com/tristankechlo/Tool-Leveling/wiki/Config#allowIncompatibleEnchantments) |
-| `allowWrongEnchantments` | boolean | true | [click me](https://github.com/tristankechlo/Tool-Leveling/wiki/Config#allowWrongEnchantments) |
-| `defaultItemWorth` | long | 10 | [click me](https://github.com/tristankechlo/Tool-Leveling/wiki/Config#defaultItemWorth) |
-| `allowLevelingOfUselessEnchantments` | boolean | true | [click me](https://github.com/tristankechlo/Tool-Leveling/wiki/Config#allowLevelingOfUselessEnchantments) |
-| `allowLevelingOfBreakingEnchanments` | boolean | true | [click me](https://github.com/tristankechlo/Tool-Leveling/wiki/Config#allowLevelingOfBreakingEnchanments) |
-| `globalEnchantmentCap` | short | 0 | [click me](https://github.com/tristankechlo/Tool-Leveling/wiki/Config#globalEnchantmentCap) |
-| `enchantmentWhitelist` | array | empty array | [click me](https://github.com/tristankechlo/Tool-Leveling/wiki/Config#enchantmentWhitelist) |
-| `enchantmentBlacklist` | array | see below | [click me](https://github.com/tristankechlo/Tool-Leveling/wiki/Config#enchantmentBlacklist) |
-| `enchantmentCaps` | object | see below | [click me](https://github.com/tristankechlo/Tool-Leveling/wiki/Config#enchantmentCaps) |
+| `upgradeCostMultiplier` | double | 1.0 | [click me](https://github.com/tristankechlo/Tool-Leveling/wiki/General-Config#upgradecostmultiplier) |
+| `minUpgradeCost` | long | 1000 | [click me](https://github.com/tristankechlo/Tool-Leveling/wiki/General-Config#minUpgradeCost) |
+| `allowIncompatibleEnchantments` | boolean | true | [click me](https://github.com/tristankechlo/Tool-Leveling/wiki/General-Config#allowIncompatibleEnchantments) |
+| `allowWrongEnchantments` | boolean | true | [click me](https://github.com/tristankechlo/Tool-Leveling/wiki/General-Config#allowWrongEnchantments) |
+| `defaultItemWorth` | long | 10 | [click me](https://github.com/tristankechlo/Tool-Leveling/wiki/General-Config#defaultItemWorth) |
+| `allowLevelingOfUselessEnchantments` | boolean | true | [click me](https://github.com/tristankechlo/Tool-Leveling/wiki/General-Config#allowLevelingOfUselessEnchantments) |
+| `allowLevelingOfBreakingEnchanments` | boolean | true | [click me](https://github.com/tristankechlo/Tool-Leveling/wiki/General-Config#allowLevelingOfBreakingEnchanments) |
+| `globalEnchantmentCap` | short | 0 | [click me](https://github.com/tristankechlo/Tool-Leveling/wiki/General-Config#globalEnchantmentCap) |
+| `enchantmentWhitelist` | array | empty array | [click me](https://github.com/tristankechlo/Tool-Leveling/wiki/General-Config#enchantmentWhitelist) |
+| `enchantmentBlacklist` | array | see below | [click me](https://github.com/tristankechlo/Tool-Leveling/wiki/General-Config#enchantmentBlacklist) |
+| `enchantmentCaps` | object | see below | [click me](https://github.com/tristankechlo/Tool-Leveling/wiki/General-Config#enchantmentCaps) |
 
 ## Default Config
 this is the default config that will be generated when you start the mod the first time
