@@ -58,7 +58,7 @@
 [beacon]:https://static.wikia.nocookie.net/minecraft_gamepedia/images/2/25/Beacon_JE6_BE2.png/revision/latest/scale-to-width-down/25?cb=20200429134653
 [quartz]:https://static.wikia.nocookie.net/minecraft_gamepedia/images/6/64/Nether_Quartz_JE2_BE2.png/revision/latest/scale-to-width-down/25?cb=20191230024333
 [quartz_ore]:https://static.wikia.nocookie.net/minecraft_gamepedia/images/2/28/Nether_Quartz_Ore_JE3_BE2.png/revision/latest/scale-to-width-down/25?cb=20200317191508
-[quartz_block]:https://static.wikia.nocookie.net/minecraft_gamepedia/images/f/f8/Block_of_Quartz_JE3.png/revision/latest/scale-to-width-down/25?cb=20200226013559
+[quartz_block]:https://static.wikia.nocookie.net/minecraft_gamepedia/images/1/1f/Block_of_Quartz_JE4_BE2.png/revision/latest/scale-to-width-down/25?cb=20200226013559
 [netherite_ingot]:https://static.wikia.nocookie.net/minecraft_gamepedia/images/5/57/Netherite_Ingot_JE1.png/revision/latest/scale-to-width-down/25?cb=20200205180446
 [netherite_scrap]:https://static.wikia.nocookie.net/minecraft_gamepedia/images/3/33/Netherite_Scrap_JE2_BE1.png/revision/latest/scale-to-width-down/25?cb=20200304223056
 [netherite_block]:https://static.wikia.nocookie.net/minecraft_gamepedia/images/3/31/Block_of_Netherite_JE1_BE1.png/revision/latest/scale-to-width-down/25?cb=20200320021504
