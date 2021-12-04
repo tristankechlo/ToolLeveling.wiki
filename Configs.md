@@ -14,7 +14,7 @@ since the `modversion 1.2.0` the configuration structure of Tool Leveling looks 
 | File Name | Identifier | Usage | More Info Needed? |
 | :-: | :-: | :- | :-: |
 | *toolleveling.json* | *toolleveling:general* | all general configs for this mod | [click me](https://github.com/tristankechlo/ToolLeveling/wiki/General-Config) |
-| *item_values.json* | *toolleveling:itemValues* | item values for the toolleveling table | [click me](https://github.com/tristankechlo/ToolLeveling/wiki/Default-Item-Values) |
+| *item_values.json* | *toolleveling:itemValues* | item values for the toolleveling table | [click me](https://github.com/tristankechlo/ToolLeveling/wiki/Item-Values) |
 
 ## How to change the configs?
 the config can be edited while the client/server is running  
