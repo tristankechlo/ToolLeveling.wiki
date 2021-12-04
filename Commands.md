@@ -1,7 +1,7 @@
 ## Command Overview
-* /superenchant [details](https://github.com/tristankechlo/ToolLeveling/wiki/Commands#superenchant)
-* /toolleveling [details](https://github.com/tristankechlo/ToolLeveling/wiki/Commands#toolleveling)
-* `/openitemvalues` [details]()(https://github.com/tristankechlo/ToolLeveling/wiki/Commands#openitemvalues)
+* `/superenchant` [details](https://github.com/tristankechlo/ToolLeveling/wiki/Commands#superenchant)
+* `/toolleveling` [details](https://github.com/tristankechlo/ToolLeveling/wiki/Commands#toolleveling)
+* `/openitemvalues` [details](https://github.com/tristankechlo/ToolLeveling/wiki/Commands#openitemvalues)
 <br />  
 
 ## /superenchant
