@@ -1,6 +1,7 @@
 ## Command Overview
 * /superenchant [details](https://github.com/tristankechlo/ToolLeveling/wiki/Commands#superenchant)
 * /toolleveling [details](https://github.com/tristankechlo/ToolLeveling/wiki/Commands#toolleveling)
+* `/openitemvalues` [details]()(https://github.com/tristankechlo/ToolLeveling/wiki/Commands#openitemvalues)
 <br />  
 
 ## /superenchant
@@ -16,7 +17,7 @@ Argument explanation
 `[level]`: optional (level of the enchantment, 1 when not provided)
 
 ## /toolleveling
-General syntax: `/toolleveling config <show|reload|reset> [identifier]`  
+Syntax: `/toolleveling config <show|reload|reset> [identifier]`  
   
 Specific syntax  
 `/toolleveling config show [identifier]`: shows the path where the mentioned config is located  
@@ -24,3 +25,8 @@ Specific syntax
 `/toolleveling config reload`: reload all configs from the file system and sync them to the clients  
   
 the `[identifier]` for each config file can be found [here](https://github.com/tristankechlo/ToolLeveling/wiki/Configs#which-configs-are-there)
+
+## /openitemvalues
+Syntax: `/openitemvalues`  
+introduced in mod-version `1.2.7`  
+will show a list of all items and their value, that are specified in the config [itemvalues.json](https://github.com/tristankechlo/ToolLeveling/wiki/Default-Item-Values)
