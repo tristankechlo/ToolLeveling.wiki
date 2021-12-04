@@ -81,5 +81,5 @@
 [ghast_tear]:https://static.wikia.nocookie.net/minecraft_gamepedia/images/c/c5/Ghast_Tear_JE2_BE2.png/revision/latest/scale-to-width-down/25?cb=20190501043739
 [shulker_shell]:https://static.wikia.nocookie.net/minecraft_gamepedia/images/f/f5/Shulker_Shell_JE2_BE2.png/revision/latest/scale-to-width-down/25?cb=20190501044319
 [ender_crystal]:https://static.wikia.nocookie.net/minecraft_gamepedia/images/a/ad/End_Crystal_JE1_BE1.png/revision/latest/scale-to-width-down/25?cb=20190815034051
-[dragon_egg]:https://static.wikia.nocookie.net/minecraft_gamepedia/images/9/92/Dragon_Egg_JE1_BE1.png/revision/latest/scale-to-width-down/25?cb=20200309195238
+[dragon_egg]:https://static.wikia.nocookie.net/minecraft_gamepedia/images/4/47/Dragon_Egg_Isometric.png/revision/latest/scale-to-width-down/25?cb=20211104204702
 [dragon_head]:https://static.wikia.nocookie.net/minecraft_gamepedia/images/b/b6/Dragon_Head.png/revision/latest/scale-to-width-down/25?cb=20200309195302
