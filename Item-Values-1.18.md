@@ -13,11 +13,11 @@
 | ![lapis][lapis] | LAPIS_LAZULI | 8 | | ![lapis_ore][lapis_ore] | LAPIS_ORE | 120 | | ![deep_lapis_ore][deep_lapis_ore] | DEEPSLATE_lAPIS_ORE | 120 | | ![lapis_block][lapis_block] | LAPIS_BLOCK | 70 |
 | ![emerald][emerald] | EMERALD | 100 | | ![emerald_ore][emerald_ore] | EMERALD_ORE | 800 | | ![deep_emerald_ore][deep_emerald_ore] | DEEPSLATE_EMERALD_ORE | 800 | | ![emerald_block][emerald_block] | EMERALD_BLOCK | 900 |
 | ![redstone][redstone] | REDSTONE | 4 | | ![redstone_ore][redstone_ore] | REDSTONE_ORE | 60 | | ![deep_redstone_ore][deep_redstone_ore] | DEEPSLATE_REDSTONE_ORE | 60 | | ![redstone_block][redstone_block] | REDSTONE_BLOCK | 36 |
-| ![raw_copper][raw_copper] | RAW_COPPER | 11 | | ![raw_iron][raw_iron] | RAW_IRON | 13 | | ![raw_gold][raw_gold] | RAW_GOLD | 35 |||||
-| ![raw_copper_block][raw_copper_block] | RAW_COPPER_BLOCK | 99 | | ![raw_iron_block][raw_iron_block] | RAW_IRON_BLOCK | 117 | | ![raw_gold_block][raw_gold_block] | RAW_GOLD_BLOCK | 315 |||||
-| ![quartz][quartz] | QUARTZ | 10 | | ![quartz_ore][quartz_ore] | NETHER_QUARTZ_ORE | 40 | | ![quartz_block][quartz_block] | QUARTZ_BLOCK | 40 |||||
-| ![netherite_ingot][netherite_ingot] | NETHERITE_INGOT | 200 | | ![netherite_scrap][netherite_scrap] | NETHERITE_SCRAP | 50 | | ![ancient_debris][ancient_debris] | ANCIENT_DEBRIS | 50 |||||
-| ![netherite_block][netherite_block] | NETHERITE_BLOCK | 1800 | | ![glowstone_dust][glowstone_dust] | GLOWSTONE_DUST | 4 | | ![glowstone][glowstone] | GLOWSTONE | 15 |||||
+| ![raw_copper][raw_copper] | RAW_COPPER | 11 | | ![raw_iron][raw_iron] | RAW_IRON | 13 | | ![raw_gold][raw_gold] | RAW_GOLD | 35 | | | | |
+| ![raw_copper_block][raw_copper_block] | RAW_COPPER_BLOCK | 99 | | ![raw_iron_block][raw_iron_block] | RAW_IRON_BLOCK | 117 | | ![raw_gold_block][raw_gold_block] | RAW_GOLD_BLOCK | 315 | | | | |
+| ![quartz][quartz] | QUARTZ | 10 | | ![quartz_ore][quartz_ore] | NETHER_QUARTZ_ORE | 40 | | ![quartz_block][quartz_block] | QUARTZ_BLOCK | 40 | | | | |
+| ![netherite_ingot][netherite_ingot] | NETHERITE_INGOT | 200 | | ![netherite_scrap][netherite_scrap] | NETHERITE_SCRAP | 50 | | ![ancient_debris][ancient_debris] | ANCIENT_DEBRIS | 50 | | | | |
+| ![netherite_block][netherite_block] | NETHERITE_BLOCK | 1800 | | ![glowstone_dust][glowstone_dust] | GLOWSTONE_DUST | 4 | | ![glowstone][glowstone] | GLOWSTONE | 15 | | | | |
 ### Food
 |   | Item Name | Value | | | Item Name | Value |
 | :-: | :-: | :-: | :-: | :-: | :-: | :-: |
