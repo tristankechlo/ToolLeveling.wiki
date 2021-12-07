@@ -12,6 +12,8 @@
 | ![lapis][lapis] | LAPIS_LAZULI | 8 | | ![lapis_ore][lapis_ore] | LAPIS_ORE | 120 | | ![lapis_block][lapis_block] | LAPIS_BLOCK | 70 |
 | ![emerald][emerald] | EMERALD | 100 | | ![emerald_ore][emerald_ore] | EMERALD_ORE | 800 | | ![emerald_block][emerald_block] | EMERALD_BLOCK | 900 |
 | ![redstone][redstone] | REDSTONE | 4 | | ![redstone_ore][redstone_ore] | REDSTONE_ORE | 60 | | ![redstone_block][redstone_block] | REDSTONE_BLOCK | 36 |
+| ![raw_copper][raw_copper] | RAW_COPPER | 11 | | ![raw_iron][raw_iron] | RAW_IRON | 13 | | ![raw_gold][raw_gold] | RAW_GOLD | 35 |
+| ![raw_copper_block][raw_copper_block] | RAW_COPPER_BLOCK | 11 | | ![raw_iron_block][raw_iron_block] | RAW_IRON_BLOCK | 13 | | ![raw_gold_block][raw_gold_block] | RAW_GOLD_BLOCK | 35 |
 | ![quartz][quartz] | QUARTZ | 10 | | ![quartz_ore][quartz_ore] | NETHER_QUARTZ_ORE | 40 | | ![quartz_block][quartz_block] | QUARTZ_BLOCK | 40 |
 | ![netherite_ingot][netherite_ingot] | NETHERITE_INGOT | 200 | | ![netherite_scrap][netherite_scrap] | NETHERITE_SCRAP | 50 | | ![ancient_debris][ancient_debris] | ANCIENT_DEBRIS | 50 |
 | ![netherite_block][netherite_block] | NETHERITE_BLOCK | 1800 | | ![glowstone_dust][glowstone_dust] | GLOWSTONE_DUST | 4 | | ![glowstone][glowstone] | GLOWSTONE | 15 |
@@ -86,3 +88,9 @@
 [dragon_head]:https://static.wikia.nocookie.net/minecraft_gamepedia/images/b/b6/Dragon_Head.png/revision/latest/scale-to-width-down/25?cb=20200309195302
 [amethyst_shard]:https://static.wikia.nocookie.net/minecraft_de_gamepedia/images/4/40/Amethystscherbe.png/revision/latest/scale-to-width-down/25?cb=20201111213032
 [amethyst]:https://static.wikia.nocookie.net/minecraft_de_gamepedia/images/f/f8/Amethystblock.png/revision/latest/scale-to-width-down/25?cb=20201112090435
+[raw_copper]:https://static.wikia.nocookie.net/minecraft_gamepedia/images/1/1b/Raw_Copper_JE3_BE2.png/revision/latest/scale-to-width-down/25?cb=20210421181404
+[raw_iron]:https://static.wikia.nocookie.net/minecraft_gamepedia/images/d/d2/Raw_Iron_JE3_BE2.png/revision/latest/scale-to-width-down/25?cb=20210421181435
+[raw_gold]:https://static.wikia.nocookie.net/minecraft_gamepedia/images/6/6f/Raw_Gold_JE3_BE2.png/revision/latest/scale-to-width-down/25?cb=20210421181423
+[raw_iron_block]:https://static.wikia.nocookie.net/minecraft_gamepedia/images/d/d2/Raw_Iron_JE3_BE2.png/revision/latest/scale-to-width-down/25?cb=20210421181435
+[raw_copper_block]:https://static.wikia.nocookie.net/minecraft_gamepedia/images/9/94/Block_of_Raw_Copper_JE2_BE2.png/revision/latest/scale-to-width-down/25?cb=20210428170229
+[raw_gold_block]:https://static.wikia.nocookie.net/minecraft_gamepedia/images/a/a7/Block_of_Raw_Gold_JE3_BE2.png/revision/latest/scale-to-width-down/25?cb=20210428170557
