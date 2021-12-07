@@ -32,6 +32,7 @@
 |   | Item Name | Value |  |  | Item Name | Value |
 | :-: | :-: | :-: | :-: | :-: | :-: | :-: |
 | ![ender_chest][ender_chest] | ENDER_CHEST | 140 | | ![beacon][beacon] | BEACON | 2500 |
+| ![amethyst][amethyst] | AMETHYST_BLOCK | 11 | | ![amethyst_shard][amethyst_shard] | AMETHYST_SHARD | 17 |
 
 [coal]:https://static.wikia.nocookie.net/minecraft_gamepedia/images/5/58/Coal_JE4_BE3.png/revision/latest/scale-to-width-down/25?cb=20190430040242
 [coal_ore]:https://static.wikia.nocookie.net/minecraft_gamepedia/images/4/48/Coal_Ore_JE5_BE4.png/revision/latest/scale-to-width-down/25?cb=20210325235945
@@ -83,3 +84,5 @@
 [ender_crystal]:https://static.wikia.nocookie.net/minecraft_gamepedia/images/a/ad/End_Crystal_JE1_BE1.png/revision/latest/scale-to-width-down/25?cb=20190815034051
 [dragon_egg]:https://static.wikia.nocookie.net/minecraft_gamepedia/images/4/47/Dragon_Egg_Isometric.png/revision/latest/scale-to-width-down/25?cb=20211104204702
 [dragon_head]:https://static.wikia.nocookie.net/minecraft_gamepedia/images/b/b6/Dragon_Head.png/revision/latest/scale-to-width-down/25?cb=20200309195302
+[amethyst_shard]:https://static.wikia.nocookie.net/minecraft_de_gamepedia/images/4/40/Amethystscherbe.png/revision/latest/scale-to-width-down/25?cb=20201111213032
+[amethyst]:https://static.wikia.nocookie.net/minecraft_de_gamepedia/images/f/f8/Amethystblock.png/revision/latest/scale-to-width-down/25?cb=20201112090435
