@@ -3,16 +3,16 @@
  - all items not listed in here have the [defaultItemWorth](https://github.com/tristankechlo/ToolLeveling/wiki/General-Config#defaultItemWorth)
  - all values can be changed in the file `../config/toolleveling/item_values.json`
 ### Ores
-|   | Item Name | Value | | | Item Name | Value | | | Item Name | Value |
-| :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: |
-| ![coal][coal] | COAL | 8| | ![coal_ore][coal_ore] | COAL_ORE | 30 | | ![coal_block][coal_block] | COAL_BLOCK | 73 |
-| ![copper_ingot][copper_ingot] | COPPER_INGOT | 14 | | ![copper_ore][copper_ore] | COPPER_ORE | 10 | | ![copper_block][copper_block] | COPPER_BLOCK | 126 |
-| ![iron_ingot][iron_ingot] | IRON_INGOT | 15 | | ![iron_ore][iron_ore] | IRON_ORE | 12 | | ![iron_block][iron_block] | IRON_BLOCK | 135 |
-| ![gold_ingot][gold_ingot] | GOLD_INGOT | 40 | | ![gold_ore][gold_ore] | GOLD_ORE | 30 | | ![gold_block][gold_block] | GOLD_BLOCK | 360 |
-| ![diamond][diamond] | DIAMOND | 160 | | ![diamond_ore][diamond_ore] | DIAMOND_ORE | 160 | | ![diamond_block][diamond_block] | DIAMOND_BLOCK | 1450 |
-| ![lapis][lapis] | LAPIS_LAZULI | 8 | | ![lapis_ore][lapis_ore] | LAPIS_ORE | 120 | | ![lapis_block][lapis_block] | LAPIS_BLOCK | 70 |
-| ![emerald][emerald] | EMERALD | 100 | | ![emerald_ore][emerald_ore] | EMERALD_ORE | 800 | | ![emerald_block][emerald_block] | EMERALD_BLOCK | 900 |
-| ![redstone][redstone] | REDSTONE | 4 | | ![redstone_ore][redstone_ore] | REDSTONE_ORE | 60 | | ![redstone_block][redstone_block] | REDSTONE_BLOCK | 36 |
+| | Item Name | Value | | | Item Name | Value | | | Item Name | Value | | | Item Name | Value |
+| :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: |
+| ![coal][coal] | COAL | 8| | ![coal_ore][coal_ore] | COAL_ORE | 30 | | ![deep_coal_ore][deep_coal_ore] | DEEPSLATE_COAL_ORE | 30 | | ![coal_block][coal_block] | COAL_BLOCK | 73 |
+| ![copper_ingot][copper_ingot] | COPPER_INGOT | 14 | | ![copper_ore][copper_ore] | COPPER_ORE | 10 | | ![deep_copper_ore][deep_copper_ore] | DEEPSLATE_COPPER_ORE | 10 | | ![copper_block][copper_block] | COPPER_BLOCK | 126 |
+| ![iron_ingot][iron_ingot] | IRON_INGOT | 15 | | ![iron_ore][iron_ore] | IRON_ORE | 12 | | ![deep_iron_ore][deep_iron_ore] | DEEPSLATE_IRON_ORE | 12 | | ![iron_block][iron_block] | IRON_BLOCK | 135 |
+| ![gold_ingot][gold_ingot] | GOLD_INGOT | 40 | | ![gold_ore][gold_ore] | GOLD_ORE | 30 | | ![deep_gold_ore][deep_gold_ore] | DEEPSLATE_GOLD_ORE | 30 | | ![gold_block][gold_block] | GOLD_BLOCK | 360 |
+| ![diamond][diamond] | DIAMOND | 160 | | ![diamond_ore][diamond_ore] | DIAMOND_ORE | 160 | | ![deep_diamond_ore][deep_diamond_ore] | DEEPSLATE_DIAMOND_ORE | 160 | | ![diamond_block][diamond_block] | DIAMOND_BLOCK | 1450 |
+| ![lapis][lapis] | LAPIS_LAZULI | 8 | | ![lapis_ore][lapis_ore] | LAPIS_ORE | 120 | | ![deep_lapis_ore][deep_lapis_ore] | DEEPSLATE_lAPIS_ORE | 120 | | ![lapis_block][lapis_block] | LAPIS_BLOCK | 70 |
+| ![emerald][emerald] | EMERALD | 100 | | ![emerald_ore][emerald_ore] | EMERALD_ORE | 800 | | ![deep_emerald_ore][deep_emerald_ore] | DEEPSLATE_EMERALD_ORE | 800 | | ![emerald_block][emerald_block] | EMERALD_BLOCK | 900 |
+| ![redstone][redstone] | REDSTONE | 4 | | ![redstone_ore][redstone_ore] | REDSTONE_ORE | 60 | | ![deep_redstone_ore][deep_redstone_ore] | DEEPSLATE_REDSTONE_ORE | 60 | | ![redstone_block][redstone_block] | REDSTONE_BLOCK | 36 |
 | ![raw_copper][raw_copper] | RAW_COPPER | 11 | | ![raw_iron][raw_iron] | RAW_IRON | 13 | | ![raw_gold][raw_gold] | RAW_GOLD | 35 |
 | ![raw_copper_block][raw_copper_block] | RAW_COPPER_BLOCK | 99 | | ![raw_iron_block][raw_iron_block] | RAW_IRON_BLOCK | 117 | | ![raw_gold_block][raw_gold_block] | RAW_GOLD_BLOCK | 315 |
 | ![quartz][quartz] | QUARTZ | 10 | | ![quartz_ore][quartz_ore] | NETHER_QUARTZ_ORE | 40 | | ![quartz_block][quartz_block] | QUARTZ_BLOCK | 40 |
@@ -98,3 +98,11 @@
 [copper_ingot]:https://static.wikia.nocookie.net/minecraft_gamepedia/images/9/91/Copper_Ingot_JE2_BE1.png/revision/latest/scale-to-width-down/25?cb=20201111183617
 [copper_ore]:https://static.wikia.nocookie.net/minecraft_gamepedia/images/f/fd/Copper_Ore_JE2_BE2.png/revision/latest/scale-to-width-down/25?cb=20210610152415
 [copper_block]:https://static.wikia.nocookie.net/minecraft_gamepedia/images/8/86/Copper_Block_JE1_BE1.png/revision/latest/scale-to-width-down/25?cb=20210109051126
+[deep_coal_ore]:https://static.wikia.nocookie.net/minecraft_gamepedia/images/0/0b/Deepslate_Coal_Ore_JE1_BE2.png/revision/latest/scale-to-width-down/25?cb=20210325235749
+[deep_copper_ore]:https://static.wikia.nocookie.net/minecraft_gamepedia/images/6/6f/Deepslate_Copper_Ore_JE2_BE2.png/revision/latest/scale-to-width-down/25?cb=20210414190858
+[deep_iron_ore]:https://static.wikia.nocookie.net/minecraft_gamepedia/images/4/48/Deepslate_Iron_Ore_JE2_BE1.png/revision/latest/scale-to-width-down/25?cb=20210326000321
+[deep_gold_ore]:https://static.wikia.nocookie.net/minecraft_gamepedia/images/1/1d/Deepslate_Gold_Ore_JE2_BE1.png/revision/latest/scale-to-width-down/25?cb=20210326000354
+[deep_diamond_ore]:https://static.wikia.nocookie.net/minecraft_gamepedia/images/7/73/Deepslate_Diamond_Ore_JE2_BE1.png/revision/latest/scale-to-width-down/25?cb=20210326000424
+[deep_lapis_ore]:https://static.wikia.nocookie.net/minecraft_gamepedia/images/9/94/Deepslate_Lapis_Lazuli_Ore_JE3_BE2.png/revision/latest/scale-to-width-down/25?cb=20210414171213
+[deep_redstone_ore]:https://static.wikia.nocookie.net/minecraft_gamepedia/images/7/70/Deepslate_Redstone_Ore_JE2_BE1.png/revision/latest/scale-to-width-down/25?cb=20210326000506
+[deep_emerald_ore]:https://static.wikia.nocookie.net/minecraft_gamepedia/images/9/9c/Deepslate_Emerald_Ore_JE1_BE1.png/revision/latest/scale-to-width-down/25?cb=20210325235906
