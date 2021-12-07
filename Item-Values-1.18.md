@@ -6,6 +6,7 @@
 |   | Item Name | Value | | | Item Name | Value | | | Item Name | Value |
 | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: |
 | ![coal][coal] | COAL | 8| | ![coal_ore][coal_ore] | COAL_ORE | 30 | | ![coal_block][coal_block] | COAL_BLOCK | 73 |
+| ![copper_ingot][copper_ingot] | COPPER_INGOT | 14 | | ![copper_ore][copper_ore] | COPPER_ORE | 10 | | ![copper_block][copper_block] | COPPER_BLOCK | 126 |
 | ![iron_ingot][iron_ingot] | IRON_INGOT | 15 | | ![iron_ore][iron_ore] | IRON_ORE | 12 | | ![iron_block][iron_block] | IRON_BLOCK | 135 |
 | ![gold_ingot][gold_ingot] | GOLD_INGOT | 40 | | ![gold_ore][gold_ore] | GOLD_ORE | 30 | | ![gold_block][gold_block] | GOLD_BLOCK | 360 |
 | ![diamond][diamond] | DIAMOND | 160 | | ![diamond_ore][diamond_ore] | DIAMOND_ORE | 160 | | ![diamond_block][diamond_block] | DIAMOND_BLOCK | 1450 |
@@ -13,7 +14,7 @@
 | ![emerald][emerald] | EMERALD | 100 | | ![emerald_ore][emerald_ore] | EMERALD_ORE | 800 | | ![emerald_block][emerald_block] | EMERALD_BLOCK | 900 |
 | ![redstone][redstone] | REDSTONE | 4 | | ![redstone_ore][redstone_ore] | REDSTONE_ORE | 60 | | ![redstone_block][redstone_block] | REDSTONE_BLOCK | 36 |
 | ![raw_copper][raw_copper] | RAW_COPPER | 11 | | ![raw_iron][raw_iron] | RAW_IRON | 13 | | ![raw_gold][raw_gold] | RAW_GOLD | 35 |
-| ![raw_copper_block][raw_copper_block] | RAW_COPPER_BLOCK | 11 | | ![raw_iron_block][raw_iron_block] | RAW_IRON_BLOCK | 13 | | ![raw_gold_block][raw_gold_block] | RAW_GOLD_BLOCK | 35 |
+| ![raw_copper_block][raw_copper_block] | RAW_COPPER_BLOCK | 99 | | ![raw_iron_block][raw_iron_block] | RAW_IRON_BLOCK | 117 | | ![raw_gold_block][raw_gold_block] | RAW_GOLD_BLOCK | 315 |
 | ![quartz][quartz] | QUARTZ | 10 | | ![quartz_ore][quartz_ore] | NETHER_QUARTZ_ORE | 40 | | ![quartz_block][quartz_block] | QUARTZ_BLOCK | 40 |
 | ![netherite_ingot][netherite_ingot] | NETHERITE_INGOT | 200 | | ![netherite_scrap][netherite_scrap] | NETHERITE_SCRAP | 50 | | ![ancient_debris][ancient_debris] | ANCIENT_DEBRIS | 50 |
 | ![netherite_block][netherite_block] | NETHERITE_BLOCK | 1800 | | ![glowstone_dust][glowstone_dust] | GLOWSTONE_DUST | 4 | | ![glowstone][glowstone] | GLOWSTONE | 15 |
@@ -94,3 +95,6 @@
 [raw_iron_block]:https://static.wikia.nocookie.net/minecraft_gamepedia/images/d/d2/Raw_Iron_JE3_BE2.png/revision/latest/scale-to-width-down/25?cb=20210421181435
 [raw_copper_block]:https://static.wikia.nocookie.net/minecraft_gamepedia/images/9/94/Block_of_Raw_Copper_JE2_BE2.png/revision/latest/scale-to-width-down/25?cb=20210428170229
 [raw_gold_block]:https://static.wikia.nocookie.net/minecraft_gamepedia/images/a/a7/Block_of_Raw_Gold_JE3_BE2.png/revision/latest/scale-to-width-down/25?cb=20210428170557
+[copper_ingot]:https://static.wikia.nocookie.net/minecraft_gamepedia/images/9/91/Copper_Ingot_JE2_BE1.png/revision/latest/scale-to-width-down/25?cb=20201111183617
+[copper_ore]:https://static.wikia.nocookie.net/minecraft_gamepedia/images/f/fd/Copper_Ore_JE2_BE2.png/revision/latest/scale-to-width-down/25?cb=20210610152415
+[copper_block]:https://static.wikia.nocookie.net/minecraft_gamepedia/images/8/86/Copper_Block_JE1_BE1.png/revision/latest/scale-to-width-down/25?cb=20210109051126
