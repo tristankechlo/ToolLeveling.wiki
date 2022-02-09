@@ -3,7 +3,7 @@
 
   
 
-You can currently find information about following topics here
+You can currently find information about following topics in this wiki
  * the configuration files [click me](https://github.com/tristankechlo/ToolLeveling/wiki/Configs)
      * where to find them
      * how to change them
