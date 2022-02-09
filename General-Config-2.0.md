@@ -125,4 +125,4 @@ this is the default config that will be generated when you start the mod the fir
 ### enchantmentUpgradeCostModifier
  * if you want a specific enchantment to be cheaper/more expensive than others, add it to this list
  * a `json object of key-value-pairs`, where the `key is the enchantment` and the `value is a multiplier`
- * example `"minecraft:looting" : 1.5` this will make the looting enchantment 1.5 times more expensive than the other enchanmtents
+ * example `"minecraft:looting" : 1.5` this will make the looting enchantment 1.5 times more expensive than the other enchantments
