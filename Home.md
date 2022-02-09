@@ -1,5 +1,8 @@
-## Welcome to the Tool-Leveling Wiki!
+![Tool Leveling](https://i.ibb.co/8m7w413/Tool-Leveling-Banner.png)
   
+
+  
+
 You can currently find information about following topics here
  * the configuration files [click me](https://github.com/tristankechlo/ToolLeveling/wiki/Configs)
      * where to find them
