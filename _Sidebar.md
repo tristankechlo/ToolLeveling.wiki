@@ -1,9 +1,9 @@
 * [Home][home]
 * [Configs][configs]
     * [General Config][config]
-    * [General Config 2.0][config4]
+    * [General Config since 1.18.1-1.3.0][config4]
     * [Item Values][config2]
-    * [Item Values MC 1.18][config3]
+    * [Item Values since 1.18][config3]
 * [Commands][commands]
 
 [home]: https://github.com/tristankechlo/Tool-Leveling/wiki
