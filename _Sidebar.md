@@ -12,4 +12,4 @@
 [commands]: https://github.com/tristankechlo/Tool-Leveling/wiki/Commands
 [config2]: https://github.com/tristankechlo/ToolLeveling/wiki/Item-Values
 [config3]: https://github.com/tristankechlo/ToolLeveling/wiki/Item-Values-1.18
-[config4]: https://github.com/tristankechlo/ToolLeveling/wiki/General-Config-2.0
+[config4]: https://github.com/tristankechlo/ToolLeveling/wiki/General-Config-1.18.1-1.3.0
