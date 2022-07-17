@@ -1,8 +1,8 @@
 * [Home][home]
 * [Configs][configs]
     * [General Config][config]
-    * [General Config since 1.18.1-1.3.0][config4]
     * [Item Values][config2]
+    * [General Config since 1.18.1-1.3.0][config4]
     * [Item Values since 1.18][config3]
 * [Commands][commands]
 
