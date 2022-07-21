@@ -11,5 +11,5 @@
     * [Config Overview](https://github.com/tristankechlo/ToolLeveling/wiki/General-Information-to-the-ToolLeveling-Configs)
     * [General Config]()
     * [Item Values]()
-    * [Command Config]()
+    * [Command Config](https://github.com/tristankechlo/ToolLeveling/wiki/Config-command_config.json)
     * [Commands](https://github.com/tristankechlo/ToolLeveling/wiki/Commands-implemented-by-ToolLeveling)
