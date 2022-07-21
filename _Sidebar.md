@@ -1,15 +1,8 @@
-* [Home][home]
-* [Configs][configs]
-    * [General Config][config]
-    * [Item Values][config2]
-    * [General Config since 1.18.1-1.3.0][config4]
-    * [Item Values since 1.18][config3]
-* [Commands][commands]
-
-[home]: https://github.com/tristankechlo/Tool-Leveling/wiki
-[configs]: https://github.com/tristankechlo/Tool-Leveling/wiki/Configs 
-[config]: https://github.com/tristankechlo/ToolLeveling/wiki/General-Config
-[commands]: https://github.com/tristankechlo/Tool-Leveling/wiki/Commands
-[config2]: https://github.com/tristankechlo/ToolLeveling/wiki/Item-Values
-[config3]: https://github.com/tristankechlo/ToolLeveling/wiki/Item-Values-1.18
-[config4]: https://github.com/tristankechlo/ToolLeveling/wiki/General-Config-1.18.1-1.3.0
+* [Home](https://github.com/tristankechlo/Tool-Leveling/wiki)
+* [Configs](https://github.com/tristankechlo/Tool-Leveling/wiki/Configs)
+    * [General Config](https://github.com/tristankechlo/ToolLeveling/wiki/General-Config)
+    * [Item Values](https://github.com/tristankechlo/ToolLeveling/wiki/Item-Values)
+    * [General Config since 1.18.1-1.3.0](https://github.com/tristankechlo/ToolLeveling/wiki/General-Config-1.18.1-1.3.0)
+    * [Item Values since 1.18](https://github.com/tristankechlo/ToolLeveling/wiki/Item-Values-1.18)
+    * [Configs since 1.19-1.4.0](https://gist.github.com/tristankechlo/a7f826df8d5fecbe3fe187f1c13a2af4)
+* [Commands](https://github.com/tristankechlo/Tool-Leveling/wiki/Commands)
