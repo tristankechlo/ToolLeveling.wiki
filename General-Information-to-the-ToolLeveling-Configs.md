@@ -1,3 +1,4 @@
+**THIS PAGE ONLY APPLIES TO MODVERSIONS >= 1.4.0**  
 - the config can be edited while the client/server is running  
 - when you are playing on a server, only the server needs to edit the config  
 - the server config will be synced to the clients when they join, or when the configs are reloaded  
