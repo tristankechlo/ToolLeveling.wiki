@@ -1,7 +1,7 @@
 
 | Option| Datatype | Default | Detail|
 | --- | --- | --- | --- |
-| `upgradeCostMultiplier` | double | 1.0 | [click me](https://github.com/tristankechlo/ToolLeveling/wiki/General-Config#upgradecostmultiplier) |
+| `upgradeCostMultiplier` | double | 1.0 | [click me](#upgradecostmultiplier) |
 | `minUpgradeCost` | long | 1000 | [click me](https://github.com/tristankechlo/ToolLeveling/wiki/General-Config#minUpgradeCost) |
 | `allowIncompatibleEnchantments` | boolean | true | [click me](https://github.com/tristankechlo/ToolLeveling/wiki/General-Config#allowIncompatibleEnchantments) |
 | `allowWrongEnchantments` | boolean | true | [click me](https://github.com/tristankechlo/ToolLeveling/wiki/General-Config#allowWrongEnchantments) |
