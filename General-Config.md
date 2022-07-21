@@ -2,20 +2,20 @@
 | Option| Datatype | Default | Detail|
 | --- | --- | --- | --- |
 | `upgradeCostMultiplier` | double | 1.0 | [click me](#upgradecostmultiplier) |
-| `minUpgradeCost` | long | 1000 | [click me](https://github.com/tristankechlo/ToolLeveling/wiki/General-Config#minUpgradeCost) |
-| `allowIncompatibleEnchantments` | boolean | true | [click me](https://github.com/tristankechlo/ToolLeveling/wiki/General-Config#allowIncompatibleEnchantments) |
-| `allowWrongEnchantments` | boolean | true | [click me](https://github.com/tristankechlo/ToolLeveling/wiki/General-Config#allowWrongEnchantments) |
-| `defaultItemWorth` | long | 10 | [click me](https://github.com/tristankechlo/ToolLeveling/wiki/General-Config#defaultItemWorth) |
-| `allowLevelingOfUselessEnchantments` | boolean | true | [click me](https://github.com/tristankechlo/ToolLeveling/wiki/General-Config#allowLevelingOfUselessEnchantments) |
-| `allowLevelingOfBreakingEnchanments` | boolean | true | [click me](https://github.com/tristankechlo/ToolLeveling/wiki/General-Config#allowLevelingOfBreakingEnchanments) |
-| `globalEnchantmentCap` | short | 0 | [click me](https://github.com/tristankechlo/ToolLeveling/wiki/General-Config#globalEnchantmentCap) |
-| `enchantmentWhitelist` | array | empty array | [click me](https://github.com/tristankechlo/ToolLeveling/wiki/General-Config#enchantmentWhitelist) |
-| `enchantmentBlacklist` | array | see below | [click me](https://github.com/tristankechlo/ToolLeveling/wiki/General-Config#enchantmentBlacklist) |
-| `enchantmentCaps` | object | see below | [click me](https://github.com/tristankechlo/ToolLeveling/wiki/General-Config#enchantmentCaps) |
+| `minUpgradeCost` | long | 1000 | [click me](#minUpgradeCost) |
+| `allowIncompatibleEnchantments` | boolean | true | [click me](#allowIncompatibleEnchantments) |
+| `allowWrongEnchantments` | boolean | true | [click me](#allowWrongEnchantments) |
+| `defaultItemWorth` | long | 10 | [click me](#defaultItemWorth) |
+| `allowLevelingOfUselessEnchantments` | boolean | true | [click me](#allowLevelingOfUselessEnchantments) |
+| `allowLevelingOfBreakingEnchanments` | boolean | true | [click me](#allowLevelingOfBreakingEnchanments) |
+| `globalEnchantmentCap` | short | 0 | [click me](#globalEnchantmentCap) |
+| `enchantmentWhitelist` | array | empty array | [click me](#enchantmentWhitelist) |
+| `enchantmentBlacklist` | array | see below | [click me](#enchantmentBlacklist) |
+| `enchantmentCaps` | object | see below | [click me](#enchantmentCaps) |
 
 ## Default Config
 this is the default config that will be generated when you start the mod the first time
-```jsoniq
+```json
 {
 	"upgradeCostMultiplier" : 1.0,
 	"minUpgradeCost" : 1000,
