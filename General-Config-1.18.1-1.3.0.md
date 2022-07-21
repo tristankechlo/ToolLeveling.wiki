@@ -1,19 +1,19 @@
 
 | Option| Datatype | Default | Detail|
 | --- | --- | --- | --- |
-| `globalUpgradeCostMultiplier` | double | 1.0 | [click me](https://github.com/tristankechlo/Tool-Leveling/wiki/General-Config-1.18.1-1.3.0#globalUpgradeCostMultiplier) |
-| `minUpgradeCost` | long | 1000 | [click me](https://github.com/tristankechlo/Tool-Leveling/wiki/General-Config-1.18.1-1.3.0#minUpgradeCost) |
-| `allowIncompatibleEnchantments` | boolean | true | [click me](https://github.com/tristankechlo/Tool-Leveling/wiki/General-Config-1.18.1-1.3.0#allowIncompatibleEnchantments) |
-| `allowWrongEnchantments` | boolean | true | [click me](https://github.com/tristankechlo/Tool-Leveling/wiki/General-Config-1.18.1-1.3.0#allowWrongEnchantments) |
-| `defaultItemWorth` | long | 10 | [click me](https://github.com/tristankechlo/Tool-Leveling/wiki/General-Config-1.18.1-1.3.0#defaultItemWorth) |
-| `allowLevelingOfUselessEnchantments` | boolean | true | [click me](https://github.com/tristankechlo/Tool-Leveling/wiki/General-Config-1.18.1-1.3.0#allowLevelingOfUselessEnchantments) |
-| `allowLevelingOfBreakingEnchanments` | boolean | true | [click me](https://github.com/tristankechlo/Tool-Leveling/wiki/General-Config-1.18.1-1.3.0#allowLevelingOfBreakingEnchanments) |
-| `freeUpgradesForCreativePlayers` | boolean | true | [click me](https://github.com/tristankechlo/Tool-Leveling/wiki/General-Config-1.18.1-1.3.0#freeUpgradesForCreativePlayers) |
-| `globalEnchantmentCap` | short | 0 | [click me](https://github.com/tristankechlo/Tool-Leveling/wiki/General-Config-1.18.1-1.3.0#globalEnchantmentCap) |
-| `enchantmentWhitelist` | array | empty array | [click me](https://github.com/tristankechlo/Tool-Leveling/wiki/General-Config-1.18.1-1.3.0#enchantmentWhitelist) |
-| `enchantmentBlacklist` | array | see below | [click me](https://github.com/tristankechlo/Tool-Leveling/wiki/General-Config-1.18.1-1.3.0#enchantmentBlacklist) |
-| `enchantmentCaps` | object | see below | [click me](https://github.com/tristankechlo/Tool-Leveling/wiki/General-Config-1.18.1-1.3.0#enchantmentCaps) |
-| `enchantmentUpgradeCostModifier` | object | see below | [click me](https://github.com/tristankechlo/Tool-Leveling/wiki/General-Config-1.18.1-1.3.0#enchantmentUpgradeCostModifier) |
+| `globalUpgradeCostMultiplier` | double | 1.0 | [click me](https://github.com/tristankechlo/ToolLeveling/wiki/General-Config-1.18.1-1.3.0#globalUpgradeCostMultiplier) |
+| `minUpgradeCost` | long | 1000 | [click me](https://github.com/tristankechlo/ToolLeveling/wiki/General-Config-1.18.1-1.3.0#minUpgradeCost) |
+| `allowIncompatibleEnchantments` | boolean | true | [click me](https://github.com/tristankechlo/ToolLeveling/wiki/General-Config-1.18.1-1.3.0#allowIncompatibleEnchantments) |
+| `allowWrongEnchantments` | boolean | true | [click me](https://github.com/tristankechlo/ToolLeveling/wiki/General-Config-1.18.1-1.3.0#allowWrongEnchantments) |
+| `defaultItemWorth` | long | 10 | [click me](https://github.com/tristankechlo/ToolLeveling/wiki/General-Config-1.18.1-1.3.0#defaultItemWorth) |
+| `allowLevelingOfUselessEnchantments` | boolean | true | [click me](https://github.com/tristankechlo/ToolLeveling/wiki/General-Config-1.18.1-1.3.0#allowLevelingOfUselessEnchantments) |
+| `allowLevelingOfBreakingEnchanments` | boolean | true | [click me](https://github.com/tristankechlo/ToolLeveling/wiki/General-Config-1.18.1-1.3.0#allowLevelingOfBreakingEnchanments) |
+| `freeUpgradesForCreativePlayers` | boolean | true | [click me](https://github.com/tristankechlo/ToolLeveling/wiki/General-Config-1.18.1-1.3.0#freeUpgradesForCreativePlayers) |
+| `globalEnchantmentCap` | short | 0 | [click me](https://github.com/tristankechlo/ToolLeveling/wiki/General-Config-1.18.1-1.3.0#globalEnchantmentCap) |
+| `enchantmentWhitelist` | array | empty array | [click me](https://github.com/tristankechlo/ToolLeveling/wiki/General-Config-1.18.1-1.3.0#enchantmentWhitelist) |
+| `enchantmentBlacklist` | array | see below | [click me](https://github.com/tristankechlo/ToolLeveling/wiki/General-Config-1.18.1-1.3.0#enchantmentBlacklist) |
+| `enchantmentCaps` | object | see below | [click me](https://github.com/tristankechlo/ToolLeveling/wiki/General-Config-1.18.1-1.3.0#enchantmentCaps) |
+| `enchantmentUpgradeCostModifier` | object | see below | [click me](https://github.com/tristankechlo/ToolLeveling/wiki/General-Config-1.18.1-1.3.0#enchantmentUpgradeCostModifier) |
 
 ## Default Config
 this is the default config that will be generated when you start the mod the first time
