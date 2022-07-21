@@ -1,4 +1,4 @@
-# Commands implemented by ToolLeveling
+**THIS PAGE ONLY APPLIES TO MODVERSIONS >= 1.4.0**  
 all available commands:  
 - `/toolleveling` [details](#toolleveling)  
 - `/superenchant` [details](#superenchant)
