@@ -22,13 +22,13 @@
 
 ### tool_leveling_table.json
 This config file contains all options that are used in the tool leveling table.  
-Explanation to all options can be found here https://gist.github.com/tristankechlo/3818a20804ba69809422de42bf51ee81  
+Explanation to all options can be found here https://github.com/tristankechlo/ToolLeveling/wiki/Config-tool_leveling_table.json  
 
 ### item_values.json
 In this config file you can define the worth of each item.  
-Explanation to all options can be found here https://gist.github.com/tristankechlo/31903eaca2c3f05cde7223cb2c19b416  
+Explanation to all options can be found here https://github.com/tristankechlo/ToolLeveling/wiki/Config-item_values.json  
 
 ### command_config.json
 This config file contains all options that are used in the commands.  
-Explanation to all options can be found here https://gist.github.com/tristankechlo/246643b3c94d8ad4aabfc37165a891d7  
+Explanation to all options can be found here https://github.com/tristankechlo/ToolLeveling/wiki/Config-command_config.json  
 
