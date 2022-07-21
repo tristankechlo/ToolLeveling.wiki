@@ -2,9 +2,7 @@
   
 //TODO short description
 
-# Details to the config options
-
-## General Options
+# General Options
 
 ### minimum_upgrade_cost
 minimum payment cost for all enchantments  
@@ -34,7 +32,7 @@ Whether or not players in creative mode can use the tool_leveling_table without 
 &#45; default: true  
 &#45; values: either *true* or *false*  
 
-## Enchantment Options
+# Enchantment Options
 
 ### enchantment_whitelist
 If there are enchantments listed in here, all enchantments that are not in the list will be allowed to be upgraded.  
