@@ -1,3 +1,5 @@
+**THIS PAGE ONLY APPLIES TO MODVERSIONS >= 1.4.0**  
+  
 This config-file contains all options to control the commands added by this mod.
 
 # Options for the command /superenchant
