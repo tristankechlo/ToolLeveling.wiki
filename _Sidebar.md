@@ -9,4 +9,7 @@
     * [Item Values](https://github.com/tristankechlo/ToolLeveling/wiki/Item-Values-1.18)
 * Modversion 1.4.0
     * [Config Overview](https://github.com/tristankechlo/ToolLeveling/wiki/General-Information-to-the-ToolLeveling-Configs)
+    * [General Config]()
+    * [Item Values]()
+    * [Command Config]()
     * [Commands](https://github.com/tristankechlo/ToolLeveling/wiki/Commands-implemented-by-ToolLeveling)
