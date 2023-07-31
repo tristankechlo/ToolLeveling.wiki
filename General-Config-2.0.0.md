@@ -34,12 +34,12 @@ how many books are required to start the enchantment process
 
 ### bonus_item_more_enchantments
 what item is required to increase the amount of enchantments that can be added to an item  
-parsed as an ingredient, the format for this is outlined here https://origins.readthedocs.io/en/latest/types/data_types/ingredient/
+parsed as an ingredient, the format for this is outlined [here](https://origins.readthedocs.io/en/latest/types/data_types/ingredient/)  
 &#45; type: object
 
 ### bonus_item_more_levels
 what item is required to increase the amount of levels that can be added to an enchantment  
-parsed as an ingredient, the format for this is outlined here https://origins.readthedocs.io/en/latest/types/data_types/ingredient/  
+parsed as an ingredient, the format for this is outlined [here](https://origins.readthedocs.io/en/latest/types/data_types/ingredient/)  
 &#45; type: object
 
 
