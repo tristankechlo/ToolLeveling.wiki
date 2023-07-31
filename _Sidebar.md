@@ -14,3 +14,7 @@
         * [Command Config](https://github.com/tristankechlo/ToolLeveling/wiki/Config-command_config.json)
     * [Command Explanation](https://github.com/tristankechlo/ToolLeveling/wiki/Commands-implemented-by-ToolLeveling)
 * Modversion >2.0.0
+    * [Config Overview](https://github.com/tristankechlo/ToolLeveling/wiki/Config-Overview-2.0.0)
+        * [General Config](https://github.com/tristankechlo/ToolLeveling/wiki/General-Config-2.0.0)
+        * [Command Config](https://github.com/tristankechlo/ToolLeveling/wiki/Command-Config-2.0.0)
+    * [Command Explanation](https://github.com/tristankechlo/ToolLeveling/wiki/Command-Overview-2.0.0)
