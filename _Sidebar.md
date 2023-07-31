@@ -13,3 +13,4 @@
         * [Item Values](https://github.com/tristankechlo/ToolLeveling/wiki/Config-item_values.json)
         * [Command Config](https://github.com/tristankechlo/ToolLeveling/wiki/Config-command_config.json)
     * [Command Explanation](https://github.com/tristankechlo/ToolLeveling/wiki/Commands-implemented-by-ToolLeveling)
+* Modversion 2.0.0
