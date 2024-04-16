@@ -25,7 +25,7 @@ the config file can be opened with any text editor, but one with syntax highligh
 edit the config file and save it once you are done  
 before you try to sync the config, check if  the file has the correct json-syntax,  
 test your configuration for the syntax on this website: [https://jsonlint.com/](https://jsonlint.com/)  
-```if you try to sync a config with incorrect syntaxt, it will reset to the default values```
+```if you try to sync a config with incorrect syntax, it will reset to the default values```
   
 when you edit the config while the client/server is closed,  
 it will be loaded automatically when you start the client/server the next time  
